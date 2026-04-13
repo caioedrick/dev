@@ -147,6 +147,9 @@ section#projetos span {
 }
 
 /* CONTATO */
+#contato {
+  margin-top: 50px;
+}
 
 section#contato h2 {
   margin-bottom: 30px;
@@ -170,7 +173,10 @@ section#contato h2 {
 .contato {
   background: #b1b8c4a1;
   padding: 10px;
-  border-radius: 50%;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #000000;
+  text-align: center;
   
   transition: 0.3s;
 }
